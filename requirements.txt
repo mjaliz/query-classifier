@@ -1,0 +1,6 @@
+torch>=2.0.0
+torchserve>=0.9.0
+torch-model-archiver>=0.9.0
+transformers>=4.35.0
+sentencepiece>=0.1.99
+protobuf>=3.20.0
